@@ -2,6 +2,12 @@
 
 _26 October 2026 · status: L0 ready for Sprint 1; L1 and L2 planned for Sprint 2_
 
+_Update, 15 December 2026: L1 and L2 move to Sprint 3, because subtasks
+(backlog 8.3) became Sprint 2 ([`sprint-2.md`](sprint-2.md)). Where this
+note says Sprint 2 for L1 and L2, read Sprint 3. Their planned decisions
+renumber too, since subtasks take D20: completing in Lunatask becomes D21,
+and names from the export becomes D22._
+
 The first sprint under the refine-then-build process. It takes the two open
 Phase 3 follow-ups, which matter more now that the app sits above Lunatask
 rather than replacing it (D19). Both apps stay in daily use, so closing a

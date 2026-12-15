@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "project": {
+    "id": "task-app",
+    "name": "Task app",
+    "kind": "sprint"
+  },
+  "writtenAt": "2026-12-15T04:10:50Z",
+  "writtenBy": "sprint-refine, task app session",
+  "lastActivity": "2026-12-15",
+  "links": {
+    "repo": "https://github.com/rorymcclelland/task-manager",
+    "backlog": "https://github.com/rorymcclelland/task-manager/blob/main/BACKLOG.md"
+  },
+  "sprint": {
+    "number": "2",
+    "title": "Subtasks",
+    "stage": "ready",
+    "stageSince": "2026-12-15",
+    "stories": [
+      { "id": "ST1", "title": "Subtasks in the data model and API", "size": "M", "status": "Ready, Sprint 2" },
+      { "id": "ST2", "title": "Move a task under another, and convert the GitHub tasks", "size": "S", "status": "Ready, Sprint 2" },
+      { "id": "ST3", "title": "See a parent's progress, and open its steps", "size": "M", "status": "Ready, Sprint 2" },
+      { "id": "ST4", "title": "Close a parent and its steps cleanly", "size": "S", "status": "Ready, Sprint 2" },
+      { "id": "ST5", "title": "Duplicates, the review and merging understand steps", "size": "S", "status": "Ready, Sprint 2" },
+      { "id": "ST6", "title": "Capture steps from indented lines, and add a step in the app", "size": "M", "status": "Ready, Sprint 2" }
+    ]
+  },
+  "waiting": [
+    {
+      "id": "GO2",
+      "type": "question",
+      "text": "Sprint 2 (subtasks) is refined and questions A to H are answered: say go to start building.",
+      "recommendation": "Go.",
+      "askedOn": "2026-12-15",
+      "source": "docs/refinement/sprint-2.md"
+    }
+  ],
+  "notes": "Sprint 1 (the Lunatask spike, L0) is still open: its second run's findings aren't recorded yet. L1 and L2 move to Sprint 3."
+}
